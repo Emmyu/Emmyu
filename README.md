@@ -15,7 +15,7 @@
 
 - 📝 I regularly write articles on [https://medium.com/@emmyunng_93087](https://medium.com/@emmyunng_93087)
 
-- 💬 Ask me about **Dart, Html , CSS , react , React Native**
+- 💬 Ask me about **Dart and Flutter, Html , CSS , react , React Native**
 
 - 📫 How to reach me **emmyunng@gmail.com**
 
