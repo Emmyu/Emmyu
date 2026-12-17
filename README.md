@@ -7,11 +7,9 @@
 
 - 🔭 I’m currently working on **Hure**
 
-- 🌱 I’m currently learning **Python, Coursera**
-
 - 👯 I’m looking to collaborate on **Flutter and Ml projects**
 
-- 👨‍💻 All of my projects are available at [https://justemmy.framer.ai/)
+- 👨‍💻 All of my projects are available at [http://aderemiemmanuel.vercel.app/)
 
 - 📝 I regularly write articles on [https://medium.com/@emmyunng_93087](https://medium.com/@emmyunng_93087)
 
